@@ -19,27 +19,27 @@
   </description>
   <screenshots>
     <screenshot type="default">
-      <image>https://www.popcornfx.com/wp-content/uploads/2021/09/1_EffectEditor_Layergraph.jpg</image>
+      <image>https://downloads.popcornfx.com/flathub/1_EffectEditor_Layergraph.jpg</image>
       <caption>Realtime 3D viewport, layergraph to understand the flow of events</caption>
     </screenshot>
     <screenshot>
-      <image>https://www.popcornfx.com/wp-content/uploads/2021/09/2_EffectEditor_CurveEditor.jpg</image>
+      <image>https://downloads.popcornfx.com/flathub/2_EffectEditor_CurveEditor.jpg</image>
       <caption>Dedicated curve editor &amp; color picker</caption>
     </screenshot>
     <screenshot>
-      <image>https://www.popcornfx.com/wp-content/uploads/2021/09/3_EffectEditor_Backdrops.jpg</image>
+      <image>https://downloads.popcornfx.com/flathub/3_EffectEditor_Backdrops.jpg</image>
       <caption>Particle node graph &amp; backdrops scene graph</caption>
     </screenshot>
     <screenshot>
-      <image>https://www.popcornfx.com/wp-content/uploads/2021/09/4_EffectEditor_Overdraw.jpg</image>
+      <image>https://downloads.popcornfx.com/flathub/4_EffectEditor_Overdraw.jpg</image>
       <caption>Memory usage, statistics &amp; overdraw visualizer</caption>
     </screenshot>
     <screenshot>
-      <image>https://www.popcornfx.com/wp-content/uploads/2021/09/5_EffectEditor_Performance.jpg</image>
+      <image>https://downloads.popcornfx.com/flathub/5_EffectEditor_Performance.jpg</image>
       <caption>Performance hotspots view &amp; materials batching</caption>
     </screenshot>
     <screenshot>
-      <image>https://www.popcornfx.com/wp-content/uploads/2021/09/6_EffectEditor_IR.jpg</image>
+      <image>https://downloads.popcornfx.com/flathub/6_EffectEditor_IR.jpg</image>
       <caption>In-depth debugging of particle instructions</caption>
     </screenshot>
   </screenshots>
