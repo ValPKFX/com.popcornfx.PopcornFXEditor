@@ -8,10 +8,8 @@ tags:
 finish-args:
   - --filesystem=host
   - --share=network
-  # wayland is currently broken
-  - --socket=x11
-  #- --socket=wayland
-  #- --socket=fallback-x11
+  - --socket=wayland
+  - --socket=fallback-x11
   - --share=ipc
   - --device=dri
 modules:
