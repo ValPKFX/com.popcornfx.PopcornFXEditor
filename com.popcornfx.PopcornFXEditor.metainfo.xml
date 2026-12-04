@@ -22,6 +22,10 @@
     <control>pointing</control>
     <display_length compare="ge">768</display_length>
   </requires>
+  <branding>
+    <color type="primary" scheme_preference="light">#009ACE</color>
+    <color type="primary" scheme_preference="dark">#114C5F</color>
+  </branding>
   <screenshots>
     <screenshot type="default">
       <image>https://downloads.popcornfx.com/flathub/1_EffectEditor_Layergraph.jpg</image>
